@@ -432,11 +432,10 @@ a { color: var(--fg); text-decoration-color: var(--fg); }
   text-align: center;
   max-width: 540px;
 }
-/* User-supplied "Musician's License" ID card image (photo/name/role/stamp
-   already part of the graphic) — just framed with a drop shadow. */
-.musician-license {
+/* Profile picture: the transparent cut-out as is, no frame or shadow. */
+.profile-photo {
   display: block;
-  width: min(420px, 100%);
+  width: min(270px, 80%);
   height: auto;
   margin: 12px 0 28px;
 }

@@ -71,8 +71,9 @@ things worth knowing:
 ### Logo & profile photo
 - `assets/logo/logo.png` — drop it in to show a logo above the (now smaller)
   ATAMAQTRS title; the `<img>` fails silently until the file exists.
-- `assets/img/profile.jpg` — already in place, shown as a circular photo in
-  the About section.
+- `assets/img/profile.webp` — the About section's profile picture (transparent
+  cut-out). Replace the file to change it; `width`/`height` on the `<img>` in
+  `index.html` should match the new picture's proportions.
 
 ### Fonts
 Headings/logo use **VCR OSD Mono** (loaded from cdnfonts.com — a third-party

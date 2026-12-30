@@ -463,6 +463,55 @@ a { color: var(--fg); text-decoration-color: var(--fg); }
   letter-spacing: 0.02em;
 }
 
+/* ===== Gallery ===== */
+.gallery {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas: "prev stage next" ". count .";
+  align-items: center;
+  column-gap: clamp(8px, 1.5vw, 16px);
+  width: min(1040px, 100%);
+}
+.gallery-stage {
+  grid-area: stage;
+  height: min(64vh, 640px);
+  height: min(64dvh, 640px);
+  touch-action: pan-y pinch-zoom;
+}
+.gallery-stage img,
+.gallery-stage video { display: block; width: 100%; height: 100%; object-fit: contain; }
+.gallery-prev { grid-area: prev; }
+.gallery-next { grid-area: next; justify-self: end; }
+.gallery-arrow {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--fg);
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.gallery-arrow:focus-visible,
+.gallery-arrow:active { background: var(--accent); color: var(--bg); }
+@media (hover: hover) {
+  .gallery-arrow:hover { background: var(--accent); color: var(--bg); }
+}
+.gallery-count {
+  grid-area: count;
+  margin: 12px 0 0;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  color: var(--fg-dim);
+}
+/* Phones: the picture gets the full width, arrows move underneath it. */
+@media (max-width: 700px) {
+  .gallery { grid-template-areas: "stage stage stage" "prev count next"; row-gap: 12px; }
+  .gallery-stage { height: min(60vh, 520px); height: min(60dvh, 520px); }
+  .gallery-count { margin: 0; }
+}
+
 /* ===== Music ===== */
 /* The user's MP3-player photo (assets/img/mp3-player.png, 1099×1431). Every
    overlay below is positioned as a % of that image's own pixels:

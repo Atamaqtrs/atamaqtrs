@@ -82,6 +82,18 @@ reliability, download the `.woff2` yourself and swap the `<link>` in
 `index.html` for a local `@font-face`). Body text uses **Cormorant Garamond**
 from Google Fonts.
 
+### Gallery — photos and videos
+The section under Portfolio shows the items in `data/gallery.json`, one at a
+time, in file order (`<` `>` buttons, arrow keys, or swipe on phones).
+1. Put the file in `assets/gallery/` (photos: about 1600px on the long side;
+   videos: `.mp4` H.264, under GitHub's 100MB file limit).
+2. Add a line to `data/gallery.json`:
+```json
+{ "type": "image", "src": "assets/gallery/21.jpg" },
+{ "type": "video", "src": "assets/gallery/clip.mp4", "poster": "assets/gallery/clip.jpg" }
+```
+`poster` (the still shown before playing) and `alt` are optional.
+
 ### Portfolio — the studio
 Scrolling into the Portfolio section plays a short scene: the page goes dark and
 `assets/img/studio-dark.jpg` (lights off) shows; ~1s later the lights flicker on

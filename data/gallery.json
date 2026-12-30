@@ -1,0 +1,22 @@
+[
+  { "type": "image", "src": "assets/gallery/01.jpg" },
+  { "type": "image", "src": "assets/gallery/02.jpg" },
+  { "type": "image", "src": "assets/gallery/03.jpg" },
+  { "type": "image", "src": "assets/gallery/04.jpg" },
+  { "type": "image", "src": "assets/gallery/05.jpg" },
+  { "type": "image", "src": "assets/gallery/06.jpg" },
+  { "type": "image", "src": "assets/gallery/07.jpg" },
+  { "type": "image", "src": "assets/gallery/08.jpg" },
+  { "type": "image", "src": "assets/gallery/09.jpg" },
+  { "type": "image", "src": "assets/gallery/10.jpg" },
+  { "type": "image", "src": "assets/gallery/11.jpg" },
+  { "type": "image", "src": "assets/gallery/12.jpg" },
+  { "type": "image", "src": "assets/gallery/13.jpg" },
+  { "type": "image", "src": "assets/gallery/14.jpg" },
+  { "type": "image", "src": "assets/gallery/15.jpg" },
+  { "type": "image", "src": "assets/gallery/16.jpg" },
+  { "type": "image", "src": "assets/gallery/17.jpg" },
+  { "type": "image", "src": "assets/gallery/18.jpg" },
+  { "type": "image", "src": "assets/gallery/19.jpg" },
+  { "type": "image", "src": "assets/gallery/20.jpg" }
+]

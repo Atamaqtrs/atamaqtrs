@@ -31,6 +31,8 @@ const translations = {
   "music.heading": { en: "Music", ja: "音楽" },
   "music.more": { en: "More Music →", ja: "もっと聴く →" },
 
+  "gallery.heading": { en: "Gallery", ja: "ギャラリー" },
+
   "portfolio.heading": { en: "Portfolio", ja: "ポートフォリオ" },
   "portfolio.more": { en: "More contents", ja: "More contents" },
   "portfolio.hint": { en: "Click a monitor", ja: "モニターをクリック" },
